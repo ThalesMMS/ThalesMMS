@@ -13,7 +13,7 @@
 
 ## About Me
 
-I'm a physician and computer science undergraduate exploring how software engineering and artificial intelligence can advance radiological practice. My radiology experience is hospital-based diagnostic imaging, including emergency/trauma and oncologic care. I have hands-on contributions to DICOM viewers, PACS infrastructure, and exploratory AI tooling for healthcare and medical imaging, and I'm comfortable moving from clinical questions to code and back.
+I'm a physician and computer scientist exploring how software engineering and artificial intelligence can advance radiological practice. My radiology experience is hospital-based diagnostic imaging, including emergency/trauma and oncologic care. I have hands-on contributions to DICOM viewers, PACS infrastructure, and exploratory AI tooling for healthcare and medical imaging, and I'm comfortable moving from clinical questions to code and back.
 
 **Main interests:**
 
