@@ -22,6 +22,7 @@ I'm a physician and computer scientist exploring how software engineering and ar
 - Infrastructure for healthcare systems (PACS, NAS, EHR, and other systems)
 - AI-assisted software engineering and developer tooling
 - Full-stack development tailored to clinical workflows
+
 [Featured projects](#featured-projects) · [IsiX plugins](#isix-plugins--segmentation) · [DICOM & PACS](#dicom--pacs) · [Research](#radiology--research) · [AI & media](#ai-audio--video) · [Teaching](#computer-science--teaching) · [Developer tools](#developer-tools--utilities)
 
 ---
